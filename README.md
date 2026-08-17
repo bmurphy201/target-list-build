@@ -7,19 +7,21 @@ borrowed and left unchecked.**
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Built by Colony Spark](https://img.shields.io/badge/built%20by-Colony%20Spark-ff5a1f.svg)](https://colonyspark.com)
 
-Our own house threshold for calling an account in market is three signals inside seven days from
-two or more stakeholders.
+**Every account-scoring model rests on a threshold: the rule that decides an account is worth
+acting on.** Ours is three or more buying signals in seven days from two or more people on the
+account, so one person clicking around never trips it alone. Cross that line and we treat the
+account as in-market.
 
-**Do not take that number.** We can tell you it works for the businesses we run it against. We
-cannot show you the study that produced it, because there isn't one. It is a working default that
-has held up in practice, which is a different and weaker thing than a measurement.
+**Do not just copy that number.** It works on the accounts we run it against, and that is all we can
+honestly claim: there is no study behind it, because we never ran one. It is a working default that
+has held up in practice, a weaker thing than a number you have actually measured.
 
-**A threshold is a hypothesis.** It earns the name "indicator" only once your own history shows it
-actually precedes your own wins. Most programs never run that check, so a borrowed guess hardens
-into a permanent fact and nobody can later say why the alert fires when it does.
+**An unvalidated threshold is a hypothesis, not an indicator.** It earns that word only once your
+own history shows it fires *before* your wins, not after. Most programs never run that check, so a
+borrowed guess hardens into fact and nobody can later explain why the alert goes off when it does.
 
-The useful part of this method is not our numbers. It is the procedure for replacing them with
-yours.
+**The useful part of this method is not our numbers. It is the procedure for replacing them with
+yours.**
 
 ## Contents
 
@@ -135,7 +137,7 @@ result? Examples are welcome, and they calibrate the method faster than the wins
 ## Credit
 
 Built and maintained by **[Colony Spark](https://colonyspark.com)**, a GTM systems architect for
-industrial vendors selling into the industrial economy. See also the
+industrial vendors. See also the
 [Revenue Messaging Framework](https://github.com/bmurphy201/revenue-messaging-framework), the
 messaging and positioning audit that runs alongside this one.
 
